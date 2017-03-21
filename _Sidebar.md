@@ -1,3 +1,5 @@
+# Cook.me Wiki!
+
 * **1. [[Home]]**
 * **2. [[Project description]]**
 * **3. [[Technologies used]]**
