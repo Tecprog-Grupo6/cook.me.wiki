@@ -7,3 +7,4 @@
 * **5. [[Methodology]]**
 * **6. [[Guidestyle]]**
 * **7. [[Environment configuration]]**
+* **8. [[Branches policy]]**
