@@ -120,4 +120,7 @@ end
 ```
 
 
-
+# **3. Syntax**
+# **4. Naming**
+Class names are ```CamelCase```.
+Methods and variables are ```snake_case```.
