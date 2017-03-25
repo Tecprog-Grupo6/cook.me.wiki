@@ -99,8 +99,10 @@ range1 = (1..10)
 exponent_variable = 2**5
 
 false_boolean = !true
-No spaces are used inside range operators.
-The when statement is indented one level deeper than case statement.
+```
+*No spaces are used inside range operators.
+*The when statement is indented one level deeper than case statement.
+`
 #wrong
 case
 when variable.action == ''
@@ -124,7 +126,7 @@ when variable.action == ''
     else
         variable.action
 end
-```
+`
 
 # **5. Line length**
  Each line must contain a maximum of 80 characters, 
