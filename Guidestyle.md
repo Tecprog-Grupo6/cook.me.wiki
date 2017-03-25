@@ -1,4 +1,4 @@
-1. [Naming Files]()
+1. [Header]()
 2. [Classes]()
 3. [Methods]()
 4. [Attributes/Variables]()
@@ -19,7 +19,14 @@
 10. [Asserts]()
 11. [A Very Brief Example]()
 
-# **1. Naming Files**
+# **1. Header**
+The header must content the class name, file name and description of the class. The lines of # contains 70 #.
+
+`######################################################################
+# File name: comments_controller.rb
+# Class name: CommentsController
+# Description: Controller used to communicate with the view highways/show
+######################################################################`
 
   
 
@@ -32,11 +39,11 @@
 
 # **4. Attributes/Variables**
 
-
+# **4. Indentation and Spacing
+The indentation levels are defined with two spaces instead of a TAB, and a single blank line must be used to separate methods from a class, or logical blocks within methods.
 
 # **5. Line length**
-
-
+ Each line must contain a maximum of 80 characters, 
 
 # **6. Comments**
 
