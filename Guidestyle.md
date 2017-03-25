@@ -33,6 +33,20 @@ The header must content the class name, file name and description of the class. 
 # **2. Indentation and Spacing**
 The indentation levels are defined with two spaces instead of a TAB, and a single blank line must be used to separate methods from a class, or logical blocks within methods.
 
+* There are only one statement per line.
+```
+# wrong
+puts 'testcase'; # superfluous semicolon
+
+puts 'test'; puts 'case' # two expressions on the same line
+
+#right
+puts 'testcase'
+
+puts 'test'
+puts 'case'
+```
+
 # **5. Line length**
  Each line must contain a maximum of 80 characters, 
 
