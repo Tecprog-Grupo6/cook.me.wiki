@@ -22,11 +22,13 @@
 # **1. Header**
 The header must content the class name, file name and description of the class. The lines of # contains 70 #.
 
-`######################################################################
-# File name: comments_controller.rb
-# Class name: CommentsController
-# Description: Controller used to communicate with the view highways/show
-######################################################################`
+
+`######################################################################`
+`# File name: comments_controller.rb`
+`# Class name: CommentsController`
+`# Description: Controller used to communicate with the view highways/show`
+`######################################################################`
+
 
   
 
