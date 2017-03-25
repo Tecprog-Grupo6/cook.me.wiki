@@ -1,5 +1,5 @@
 1. [Header]()
-2. [Classes]()
+2. [Indentation and Spacing]()
 3. [Methods]()
 4. [Attributes/Variables]()
 5. [Line Length]()
@@ -30,19 +30,7 @@ The header must content the class name, file name and description of the class. 
 ######################################################################
 ```
 
-
-  
-
-# **2. Classes**
-
- 
-
-# **3. Methods**
-
-
-# **4. Attributes/Variables**
-
-# **4. Indentation and Spacing
+# **2. Indentation and Spacing
 The indentation levels are defined with two spaces instead of a TAB, and a single blank line must be used to separate methods from a class, or logical blocks within methods.
 
 # **5. Line length**
