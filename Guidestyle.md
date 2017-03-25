@@ -66,14 +66,14 @@ end
 ```
 
 * Spaces are used after:
-* * commas
-* * colons
-* * operators
-* * semicolons
-* * around {, [, ( and before }, ] and )
-* * Spaces are also used before operators.
-* * The exception regarding operators is the exponent operator.
-* * No spaces are used after !.
+ * commas
+ * colons
+ * operators
+ * semicolons
+ * around {, [, ( and before }, ] and )
+ * Spaces are also used before operators.
+ * The exception regarding operators is the exponent operator.
+ * No spaces are used after !.
 ```#wrong
 array = [element1,element2,element3]
 
