@@ -1,5 +1,5 @@
 1. [Header](https://github.com/Tecprog-Grupo6/cook.me/wiki/Guidestyle#1-header)
-2. [Indentation and Spacing]()
+2. [Indentation and Spacing](https://github.com/Tecprog-Grupo6/cook.me/wiki/Guidestyle#2-indentation-and-spacing)
 3. [Syntax]()
 4. [Naming]()
 5. [Comments]()
