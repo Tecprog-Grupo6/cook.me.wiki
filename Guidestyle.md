@@ -56,7 +56,7 @@ class Payment < ActiveRecord::Base
     #content starts here
 end
 ```
-*Methods also must not be defined in a single-line format.
+* Methods also must not be defined in a single-line format.
 ```
 #wrong
 def refresh!; something; something_else; end
@@ -102,8 +102,8 @@ exponent_variable = 2**5
 
 false_boolean = !true
 ```
-*No spaces are used inside range operators.
-*The when statement is indented one level deeper than case statement.
+* No spaces are used inside range operators.
+* The when statement is indented one level deeper than case statement.
 ```
 #wrong
 case
