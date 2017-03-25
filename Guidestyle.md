@@ -55,7 +55,9 @@ PaymentClass = Class.new(Payment)
 class Payment < ActiveRecord::Base
     #content starts here
 end
-Methods also must not be defined in a single-line format.
+```
+*Methods also must not be defined in a single-line format.
+```
 #wrong
 def refresh!; something; something_else; end
 
@@ -102,7 +104,7 @@ false_boolean = !true
 ```
 *No spaces are used inside range operators.
 *The when statement is indented one level deeper than case statement.
-`
+```
 #wrong
 case
 when variable.action == ''
@@ -126,7 +128,7 @@ when variable.action == ''
     else
         variable.action
 end
-`
+```
 
 # **5. Line length**
  Each line must contain a maximum of 80 characters, 
