@@ -349,3 +349,44 @@ constant_sanction = "I'm a constant"
 #right
 CONSTANT_SANCTION = "I'm a constant"
 ```
+
+# ** 5. Comments**
+
+* Use block comments instead of single line comments.
+
+```
+#wrong
+=begin
+comment line
+another comment line
+=end
+
+#right
+# good
+# Comment line.
+# Another comment line.
+```
+
+* Comments are written in english.
+* Comments longer than one word are Capitalized, and end with a period. A space is used after a period.
+
+```
+#wrong
+
+# i'm a long comment, you should've notice that my lenght is being
+# greater quickly
+
+#right
+
+# I'm a long comment, you should've notice that my lenght is being
+# Greater quickly.
+```
+
+* Comments of each method must have description,parameters and its return.
+
+```
+# Description: Searchs for a enterprise according the params sent by user,
+# once did it, return a set of enterprises with pagination.
+# Parameters: none.
+# Return: @enterprises.
+```
