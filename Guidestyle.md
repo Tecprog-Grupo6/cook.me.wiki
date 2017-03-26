@@ -1,9 +1,9 @@
 1. [Header](https://github.com/Tecprog-Grupo6/cook.me/wiki/Guidestyle#1-header)
 2. [Indentation and Spacing](https://github.com/Tecprog-Grupo6/cook.me/wiki/Guidestyle#2-indentation-and-spacing)
-3. [Syntax]()
-4. [Naming]()
-5. [Comments]()
-6. [Classes and modules]()
+3. [Syntax](https://github.com/Tecprog-Grupo6/cook.me/wiki/Guidestyle#3-syntax)
+4. [Naming](https://github.com/Tecprog-Grupo6/cook.me/wiki/Guidestyle#4-Naming)
+5. [Comments](https://github.com/Tecprog-Grupo6/cook.me/wiki/Guidestyle#5-Comments)
+6. [Classes and modules](https://github.com/Tecprog-Grupo6/cook.me/wiki/Guidestyle#6-Classes and module)
 7. [Exceptions]()
 8. [Collections]()
 9. [References]()
@@ -586,3 +586,5 @@ class User
 
 end
 ```
+
+# **7. Exceptions**
