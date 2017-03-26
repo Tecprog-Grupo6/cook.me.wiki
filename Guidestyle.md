@@ -150,7 +150,7 @@ end
 ```
 #wrong
 def a_simple_method ( argument_one, argument_two, argument_three, argument_four,argument_five, argument_six, argument_seven)
-    #content starts here
+  #content starts here
 end
 
 #right
@@ -161,7 +161,7 @@ def a_simple_method ( argument_one,
                       argument_five,
                       argument_six,
                       argument_seven )
-    #content starts here
+  #content starts here
 end
 ```
 # **3. Syntax**
