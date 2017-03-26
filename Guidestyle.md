@@ -350,7 +350,7 @@ constant_sanction = "I'm a constant"
 CONSTANT_SANCTION = "I'm a constant"
 ```
 
-# ** 5. Comments**
+# **5. Comments**
 
 * Use block comments instead of single line comments.
 
