@@ -267,7 +267,7 @@ if ( 5 > 4 or 6 > 5 )
 end
 ```
 
-unless must not be used with else. if must be used instead.
+`unless` must not be used with `else`. `if` must be used > instead.
 
 * Parenthesis around parameters of methods that are part of an internal DSL, such as Rake, Rails or RSpec, methods that have a keyword status in Ruby, like attr_reader or puts, and attribute access methods, must be omitted. In any other methods, parenthesis must be used around parameters.
 
