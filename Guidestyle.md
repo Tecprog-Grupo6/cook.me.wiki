@@ -290,3 +290,55 @@ end
 Class names are `CamelCase`.
 
 Methods and variables are `snake_case`.
+
+* Names are defined in english.
+  * snake_case is used for:
+  * symbols
+  * methods
+  * variables
+  * naming files
+  * naming directories
+```
+  #wrong
+def LastPayment
+  puts paymentVariable
+end
+
+#right
+def last_payment
+  puts payment_variable
+end
+```
+```
+#wrong
+sanctioType.rb
+#right
+sanction_type.rb
+```
+```
+#wrong
+App/allModels/sanction_type.rb
+
+#right
+app/all_models/sanction_type.rb
+```
+```
+#wrong
+class User_controller < ActiveRecord::Base
+  #class content
+end
+
+#right
+class UserController < ActiveRecord::Base
+  #class content
+end
+```
+
+* ```SCREAMING_SNAKE_CASE``` is used for constants and global variables.
+```
+#wrong
+constant_sanction = "I'm a constant"
+
+#right
+CONSTANT_SANCTION = "I'm a constant"
+```
