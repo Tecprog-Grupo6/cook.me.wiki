@@ -4,7 +4,7 @@
 4. [Naming](https://github.com/Tecprog-Grupo6/cook.me/wiki/Guidestyle#4-naming)
 5. [Comments](https://github.com/Tecprog-Grupo6/cook.me/wiki/Guidestyle#5-comments)
 6. [Classes and Modules](https://github.com/Tecprog-Grupo6/cook.me/wiki/Guidestyle#6-classes-and-modules)
-7. [Exceptions]()
+7. [Exceptions](https://github.com/Tecprog-Grupo6/cook.me/wiki/Guidestyle#7-exceptions)
 8. [Collections]()
 9. [References]()
 
@@ -588,3 +588,19 @@ end
 ```
 
 # **7. Exceptions**
+
+* Exceptions are signaled with the fail method. The raise method must be used only when purposely raising the exception.
+
+* **RuntimeError** must not be explicitly specified in **fail/raise**.
+
+* **fail/raise** must not be used with an exception instance, instead being used with an exception and a message as arguments.
+
+```
+# wrong
+fail PaymentException.new('message')
+# Note that there is no way to do `fail SomeException.new('message'), backtrace`.
+
+# right
+fail PaymentException, 'message'
+# Consistent with `fail SomeException, 'message', ba´cktrace`.
+```
