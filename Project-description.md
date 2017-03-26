@@ -6,9 +6,17 @@
 |------|---------|-------------|--------|
 | March 20, 2017 | 0.0 | Adding template | Mateus de Morais |
 
-## Introduction
+## 1. Introduction
 
-## Product Vision
+## 2. Scope
+Cook.me is a social media and social networking website focused on connecting people in the cooking world. Through the service, users will be able to follow and interact with cooks and aspiring cooks from all over the world, and in addition, they will be able to post their own recipes and become famous cooks participating in the recipes ranking.
+
+## 3. Positioning
+### 3.1 Problem Description
+|The problem|              |
+|Affects    |              |
+|The impact is|            |
+|A good solution would be|  |
 
 ## Product Resources
 
