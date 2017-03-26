@@ -166,6 +166,125 @@ end
 ```
 # **3. Syntax**
 
+* Every variable must be initialized.
+
+```
+#wrong
+user_name
+user_age
+
+#right
+user_name = ""
+user_age = 0
+:: is used only for constants and constructors. Not for regular method invocation.
+```
+```
+#wrong
+PaymentClass::payment_class_method
+
+#right
+PaymentClass.payment_class_method
+EnterpriseModule::EnterpriseSomeClass::SOME_CONST
+```
+
+* Optional parameters are defined at the end of the parameters list. Each must be used instead of for, unless it is unavoidable.
+
+```
+#wrong
+def last_sanction
+    sanctions = [ "section1","section2","section3" ]
+
+    for sanction in sanctions
+        puts sanction
+    end
+end
+
+#right
+def last_sanction
+    sanctions = [ "section1","section2","section3" ]
+
+    sanctions.each do |sanction|
+        puts sanction
+    end
+end
+```
+
+* Use if/else statement to express conditions. The condition of a if/else statement is written on the same line and between parenthesis, and the body of an if/else statement is closed by {}. Opening braces are written on the same line.
+
+```
+#wrong
+if 5 > 4
+    puts "It's true"
+end
+
+#right
+if ( 5 > 4 )
+    puts "It's true"
+end
+```
+
+* Every if statement must have an additional else statement.
+
+```
+#wrong
+user_name = "Bob"
+
+if(user_name != nil)
+    puts user_name
+end
+
+#right
+if( user_name != nil )
+    puts user_name}
+else
+    #nothing to do
+end
+```
+
+* Only one expression per line is used in the body of a constructor, like if/else. comment: # (* The nested form if x;... must not be used.)
+* Ternary Operator ?: must not be used. if/then/else/end must be used instead.
+* The operator ! must be used instead of not.
+* The operators && and || must not be used. Instead, are used the keywords and and or.
+
+```
+#wrong
+if ( 5 > 4 && 6 > 5 )
+    puts "It's true"
+end
+
+if ( 5 > 4 || 6 > 5 )
+    puts "It's true"
+end
+
+#right
+
+if ( 5 > 4 and 6 > 5 )
+    puts "It's true"
+end
+
+if ( 5 > 4 or 6 > 5 )
+    puts "It's true"
+end
+```
+
+unless must not be used with else. if must be used instead.
+
+* Parenthesis around parameters of methods that are part of an internal DSL, such as Rake, Rails or RSpec, methods that have a keyword status in Ruby, like attr_reader or puts, and attribute access methods, must be omitted. In any other methods, parenthesis must be used around parameters.
+
+```
+#wrong
+class Payment
+    attr_reader( :name, :date )
+    # content starts here
+end
+
+#right
+class Payment
+    attr_reader :value, :date
+    # content starts here
+end
+```
+
 # **4. Naming**
 
 Class names are `CamelCase`.
