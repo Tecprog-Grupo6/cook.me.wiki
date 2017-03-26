@@ -124,6 +124,6 @@ end
 
 # **4. Naming**
 
-Class names are ```CamelCase```.
+Class names are `CamelCase`.
 
-Methods and variables are ```snake_case```.
+Methods and variables are `snake_case`.
