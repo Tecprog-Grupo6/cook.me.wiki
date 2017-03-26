@@ -239,7 +239,7 @@ if( user_name != nil ){
   puts user_name
   }
 else{
-  #nothing to do!
+  # nothing to do!
   }
 end
 ```
@@ -337,7 +337,7 @@ end
 
 #right
 class UserController < ActiveRecord::Base
-  #class content
+  # class content
 end
 ```
 
@@ -397,48 +397,48 @@ another comment line
 
 ```
 class Payment
-  #extend and include go first
+  # extend and include go first
   extend SomeModule
   include AnotherModule
 
-  #inner classes
+  # inner classes
   CustomErrorKlass = Class.new(StandardError)
 
-  #constants are next
+  # constants are next
   SOME_CONSTANT = 20
 
-  #afterwards we have attribute macros
+  # afterwards we have attribute macros
   attr_reader :name
 
-  #followed by other macros (if any)
+  # followed by other macros (if any)
   validates :name
 
-  #public class methods are next in line
+  # public class methods are next in line
   def self.some_method
-  #content starts here
+  # content starts here
 end
 
-  #initialization goes between class methods and other instance methods
+  # initialization goes between class methods and other instance methods
   def initialize
-    #content starts here
+    # content starts here
   end
 
-  #followed by other public instance methods
+  # followed by other public instance methods
   def some_method
-    #content starts here
+    # content starts here
   end
 
-  #protected and private methods are grouped near the end
+  # protected and private methods are grouped near the end
   protected
 
   def some_protected_method
-     #content starts here
+     # content starts here
   end
 
   private
 
   def some_private_method
-     #content starts here
+     # content starts here
   end
 
 end
@@ -448,34 +448,32 @@ end
 
 ```
 #wrong
-
-#foo.rb
+# foo.rb
 class User
   class Payment
     # 30 methods inside
 end
 
 class State
-  #20 methods inside
+  # 20 methods inside
     end
-  #30 methods inside
+  # 30 methods inside
 end
 
 #right
-
-#foo.rb
+# foo.rb
 class User
   # 30 methods inside
 end
 
-#foo/bar.rb
+# foo/bar.rb
 class User
     class Payment
         # 30 methods inside
     end
 end
 
-#foo/car.rb
+# foo/car.rb
 class User
   class State
     # 20 methods inside
@@ -493,7 +491,7 @@ class UserClass
   end
 
   def self.some_other_method
-    #content starts here
+    # content starts here
   end
 end
 
@@ -502,11 +500,11 @@ module SomeModule
   module_function
 
   def some_method
-    #content starts here
+    # content starts here
   end
 
   def some_other_method
-    #content starts here
+    # content starts here
   end
 end
 ```
@@ -564,13 +562,13 @@ attr_reader :one, :two, :three
 ```
 class Payment
   def public_method
-    #content starts here
+    # content starts here
   end
 
   private
 
   def another_private_method
-    #content starts here
+    # content starts here
     end
 
 end
@@ -581,7 +579,7 @@ end
 ```
 class User
   self.user_self_method
-    #content starts here
+    # content starts here
   end
 
 end
@@ -596,11 +594,11 @@ end
 * **fail/raise** must not be used with an exception instance, instead being used with an exception and a message as arguments.
 
 ```
-# wrong
+#wrong
 fail PaymentException.new('message')
 # Note that there is no way to do `fail SomeException.new('message'), backtrace`.
 
-# right
+#right
 fail PaymentException, 'message'
 # Consistent with `fail SomeException, 'message', ba´cktrace`.
 ```
@@ -610,21 +608,21 @@ fail PaymentException, 'message'
 * Array and hash creation notation must be used in its literal form.
 
 ```
-# wrong
+#wrong
 array = %w(here have an array)
 
-# right
+#right
 array = [ 'here',  'have',  'an', 'array' ]
 ```
 
 * Comma after the last item of an array or hash must not be used.
 
 ```
-# wrong
+#wrong
 array = [ 'here',  'have',  'an', 'array
 ', ]
 
-# right
+#right
 array = [ 'here',  'have',  'an', 'array' ]
 ```
 
@@ -641,10 +639,10 @@ First_element = array.first
 * Symbols must be used instead of strings as hash keys, unless for some reason unavoidable.
 
 ```
-# wrong
+#wrong
 hash = { 'key1' => 1, 'key2' => 2, 'key3' => 3 }
 
-# right
+#right
 hash = { key1: 1, key2: 2, key3: 3 }
 ```
 
@@ -654,7 +652,7 @@ hash = { key1: 1, key2: 2, key3: 3 }
 #wrong
 hash = { :key1 => 1, :key2 => 2, :key3 => 3 }
 
-# right
+#right
 hash = { key1: 1, key2: 2, key3: 3 }
 ```
 
