@@ -192,20 +192,20 @@ EnterpriseModule::EnterpriseSomeClass::SOME_CONST
 ```
 #wrong
 def last_sanction
-    sanctions = [ "section1","section2","section3" ]
+  sanctions = [ "section1","section2","section3" ]
 
-    for sanction in sanctions
-        puts sanction
-    end
+  for sanction in sanctions
+    puts sanction
+  end
 end
 
 #right
 def last_sanction
-    sanctions = [ "section1","section2","section3" ]
+  sanctions = [ "section1","section2","section3" ]
 
-    sanctions.each do |sanction|
-        puts sanction
-    end
+  sanctions.each do |sanction|
+    puts sanction
+  end
 end
 ```
 
@@ -214,12 +214,12 @@ end
 ```
 #wrong
 if 5 > 4
-    puts "It's true"
+  puts "It's true"
 end
 
 #right
 if ( 5 > 4 )
-    puts "It's true"
+  puts "It's true"
 end
 ```
 
@@ -229,15 +229,18 @@ end
 #wrong
 user_name = "Bob"
 
-if(user_name != nil)
-    puts user_name
+if(user_name != nil){
+  puts user_name
+  }
 end
 
 #right
-if( user_name != nil )
-    puts user_name}
-else
-    #nothing to do
+if( user_name != nil ){
+  puts user_name
+  }
+else{
+  #nothing to do!
+  }
 end
 ```
 
@@ -248,22 +251,26 @@ end
 
 ```
 #wrong
-if ( 5 > 4 && 6 > 5 )
-    puts "It's true"
+if ( 5 > 4 && 6 > 5 ){
+  puts "It's true"
+  }
 end
 
-if ( 5 > 4 || 6 > 5 )
-    puts "It's true"
+if ( 5 > 4 || 6 > 5 ){
+  puts "It's true"
+  }
 end
 
 #right
 
-if ( 5 > 4 and 6 > 5 )
-    puts "It's true"
+if ( 5 > 4 and 6 > 5 ){
+  puts "It's true"
+  }
 end
 
-if ( 5 > 4 or 6 > 5 )
-    puts "It's true"
+if ( 5 > 4 or 6 > 5 ){
+  puts "It's true"
+  }
 end
 ```
 
@@ -274,22 +281,22 @@ end
 ```
 #wrong
 class Payment
-    attr_reader( :name, :date )
-    # content starts here
+  attr_reader( :name, :date )
+  # content starts here
 end
 
 #right
 class Payment
-    attr_reader :value, :date
-    # content starts here
+  attr_reader :value, :date
+  # content starts here
 end
 ```
 
 # **4. Naming**
 
-Class names are `CamelCase`.
+* Class names are `CamelCase`.
 
-Methods and variables are `snake_case`.
+* Methods and variables are `snake_case`.
 
 * Names are defined in english.
   * snake_case is used for:
@@ -299,7 +306,7 @@ Methods and variables are `snake_case`.
   * naming files
   * naming directories
 ```
-  #wrong
+#wrong
 def LastPayment
   puts paymentVariable
 end
