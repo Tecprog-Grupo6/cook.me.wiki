@@ -22,9 +22,36 @@ The header must content the class name, file name and description of the class. 
 # **2. Indentation and Spacing**
 The indentation levels are defined with two spaces instead of a TAB.  Each line must contain a maximum of 80 characters, and a single blank line must be used to separate methods from a class, or logical blocks within methods.
 
+```
+#wrong
+def enterprise_group_ranking
+
+  @quantity = params[:sanctions_count]
+  @enterprises = Enterprise.where(sanctions_count: @quantity).paginate(:page => params[:page], :per_page => 10)
+
+end
+def payment_group_ranking
+
+  @quantity = params[:payments_count]
+  @enterprises = Enterprise.where(payments_count: @quantity).paginate(:page => params[:page], :per_page => 10)
+
+end
+
+#right
+def enterprise_group_ranking
+  @quantity = params[:sanctions_count]
+  @enterprises = Enterprise.where(sanctions_count: @quantity).paginate(:page => params[:page], :per_page => 10)
+end
+
+def payment_group_ranking
+  @quantity = params[:payments_count]
+  @enterprises = Enterprise.where(payments_count: @quantity).paginate(:page => params[:page], :per_page => 10)
+end
+```
+
 * There are only one statement per line.
 ```
-# wrong
+#wrong
 puts 'testcase'; # superfluous semicolon
 
 puts 'test'; puts 'case' # two expressions on the same line
