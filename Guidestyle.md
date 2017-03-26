@@ -341,7 +341,7 @@ class UserController < ActiveRecord::Base
 end
 ```
 
-* ```SCREAMING_SNAKE_CASE``` is used for constants and global variables.
+* `SCREAMING_SNAKE_CASE` is used for constants and global variables.
 ```
 #wrong
 constant_sanction = "I'm a constant"
@@ -418,17 +418,17 @@ class Payment
   #content starts here
 end
 
-#initialization goes between class methods and other instance methods
+  #initialization goes between class methods and other instance methods
   def initialize
     #content starts here
   end
 
-#followed by other public instance methods
+  #followed by other public instance methods
   def some_method
     #content starts here
   end
 
-#protected and private methods are grouped near the end
+  #protected and private methods are grouped near the end
   protected
 
   def some_protected_method
@@ -442,6 +442,7 @@ end
   end
 
 end
+```
 
 * Multi-line classes must not be nested. Instead, each class must have its own file.
 
@@ -542,7 +543,7 @@ class OneClass
 end
 ```
 
-* ```attr_reader``` and ```attr_accessor``` must be used instead of ```attr```.
+* `attr_reader` and `attr_accessor` must be used instead of `attr`.
 
 ```
 # wrong
@@ -575,7 +576,7 @@ class Payment
 end
 ```
 
-```self.method``` must be used to define class methods.
+`self.method` must be used to define class methods.
 
 ```
 class User
