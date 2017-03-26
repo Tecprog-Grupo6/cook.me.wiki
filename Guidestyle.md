@@ -297,6 +297,15 @@ class Payment
   # content starts here
 end
 ```
+* Logical operators ```and``` and ```or``` should replace  ```&&``` and ```||``` in logical expressions.
+
+```ruby
+#wrong
+incorrect_logic = is_fuit and (is_red or is_orange)
+
+#right
+correct_logic = is_fuit && (is_red || is_orange)
+```
 
 # **4. Naming**
 
