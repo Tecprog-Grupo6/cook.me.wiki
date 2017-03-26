@@ -390,3 +390,198 @@ another comment line
 # Parameters: none.
 # Return: @enterprises.
 ```
+
+# **6. Classes and Modules**
+
+* Classes must have a consistent structure. The class definition is followed by, in this order: extendand include, inner classes, constants, attribute macros, other macros (if any), public class methods, initializations, public instance methods, and, near the end, protected and private methods.
+
+```
+class Payment
+  #extend and include go first
+  extend SomeModule
+  include AnotherModule
+
+  #inner classes
+  CustomErrorKlass = Class.new(StandardError)
+
+  #constants are next
+  SOME_CONSTANT = 20
+
+  #afterwards we have attribute macros
+  attr_reader :name
+
+  #followed by other macros (if any)
+  validates :name
+
+  #public class methods are next in line
+  def self.some_method
+  #content starts here
+end
+
+#initialization goes between class methods and other instance methods
+  def initialize
+    #content starts here
+  end
+
+#followed by other public instance methods
+  def some_method
+    #content starts here
+  end
+
+#protected and private methods are grouped near the end
+  protected
+
+  def some_protected_method
+     #content starts here
+  end
+
+  private
+
+  def some_private_method
+     #content starts here
+  end
+
+end
+
+* Multi-line classes must not be nested. Instead, each class must have its own file.
+
+```
+#wrong
+
+#foo.rb
+class User
+  class Payment
+    # 30 methods inside
+end
+
+class State
+  #20 methods inside
+    end
+  #30 methods inside
+end
+
+#right
+
+#foo.rb
+class User
+  # 30 methods inside
+end
+
+#foo/bar.rb
+class User
+    class Payment
+        # 30 methods inside
+    end
+end
+
+#foo/car.rb
+class User
+  class State
+    # 20 methods inside
+  end
+end
+```
+
+* Modules should be preferred instead of classes, if they only have class methods. A class should only be created if it makes sense to do so.
+
+```
+#wrong
+class UserClass
+  def self.some_method
+    # content starts here
+  end
+
+  def self.some_other_method
+    #content starts here
+  end
+end
+
+#right
+module SomeModule
+  module_function
+
+  def some_method
+    #content starts here
+  end
+
+  def some_other_method
+    #content starts here
+  end
+end
+```
+
+* The attr functions must be used to define trivial accessors or mutators.
+
+```
+#wrong
+class OneClass
+  def initialize(value, date)
+    @date = date
+    @date = date
+  end
+
+  def value
+    @value
+  end
+
+  def date
+    @date
+  end
+
+end
+
+#right
+class OneClass
+  attr_reader :value, :date
+
+  def initialize(value, date)
+    @value = value
+    @date = date
+  end
+
+end
+```
+
+* ```attr_reader``` and ```attr_accessor``` must be used instead of ```attr```.
+
+```
+# wrong
+attr :value, true
+attr :one, :two, :three
+
+# right
+attr_accessor :value
+attr_reader :one, :two, :three
+```
+
+* Class variables @@ must not be used.
+
+* Visibility levels to methods, like public, protected, private, must be used properly, depending on the method and its functionality and objective.
+
+* The visibility method must be indented on the same level as the method they apply to. One blank line must be used above and below the visibility level.
+
+```
+class Payment
+  def public_method
+    #content starts here
+  end
+
+  private
+
+  def another_private_method
+    #content starts here
+    end
+
+end
+```
+
+```self.method``` must be used to define class methods.
+
+```
+class User
+    self.user_self_method
+      #content starts here
+    end
+
+end
+```
