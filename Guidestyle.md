@@ -9,14 +9,12 @@
 9. [References]()
 
 # **1. Header**
-The header must content the class name, file name and description of the class. The lines of # contains 70 #.
+The header must content the class name, file name and description of the class.
 
 ```ruby
-######################################################################
 # File name: comments_controller.rb
 # Class name: CommentsController
 # Description: Controller used to communicate with the view highways/show
-######################################################################
 ```
 
 # **2. Indentation and Spacing**
@@ -182,8 +180,10 @@ user_age
 #right
 user_name = ""
 user_age = 0
-:: is used only for constants and constructors. Not for regular method invocation.
 ```
+
+* :: is used only for constants and constructors. Not for regular method invocation.
+
 ```ruby
 #wrong
 PaymentClass::payment_class_method
