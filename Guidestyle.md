@@ -580,9 +580,9 @@ end
 
 ```
 class User
-    self.user_self_method
-      #content starts here
-    end
+  self.user_self_method
+    #content starts here
+  end
 
 end
 ```
