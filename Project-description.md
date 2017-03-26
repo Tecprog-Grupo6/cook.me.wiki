@@ -13,11 +13,10 @@ Cook.me is a social media and social networking website focused on connecting pe
 
 ## 3. Positioning
 ### 3.1 Problem Description
-|The problem|              |
-|------------------------|---------|
-|Affects    |              |
-|The impact is|            |
-|A good solution would be|  |
+|The problem| -----|             |
+|Affects    |------|              |
+|The impact is|------|             |
+|A good solution would be|------|   |
 
 ## Product Resources
 
