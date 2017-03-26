@@ -18,7 +18,9 @@ Cook.me is a social media and social networking website focused on connecting pe
 * **Affects:**
 All those who have affinity with gastronomy from the simplest to the most sophisticated.
 
-* **The impact is:**...
+* **The impact is:**
+The free sharing of gastronomic experiences.
+
 * **A good solution would be:** ...
 
 ## Product Resources
