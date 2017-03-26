@@ -3,7 +3,7 @@
 3. [Syntax](https://github.com/Tecprog-Grupo6/cook.me/wiki/Guidestyle#3-syntax)
 4. [Naming](https://github.com/Tecprog-Grupo6/cook.me/wiki/Guidestyle#4-naming)
 5. [Comments](https://github.com/Tecprog-Grupo6/cook.me/wiki/Guidestyle#5-comments)
-6. [Classes and Modules](https://github.com/Tecprog-Grupo6/cook.me/wiki/Guidestyle#6-classes-and-module)
+6. [Classes and Modules](https://github.com/Tecprog-Grupo6/cook.me/wiki/Guidestyle#6-classes-and-modules)
 7. [Exceptions]()
 8. [Collections]()
 9. [References]()
