@@ -52,7 +52,7 @@ def refresh!; something; something_else; end
 
 #right
 def refresh!
-    s = SanctionType.find_by_description(self.description)
+  s = SanctionType.find_by_description(self.description)
 end
 ```
 
@@ -108,14 +108,14 @@ end
 
 #right
 case
-when variable.action == ''
-        puts 'Case 1'
-    when variable.action == 'variable_action'
-        puts 'Case 2'
-    when variable.action == 'wrong_variable.action'
-        puts 'Case 3'
-    else
-        variable.action
+  when variable.action == ''
+    puts 'Case 1'
+  when variable.action == 'variable_action'
+    puts 'Case 2'
+  when variable.action == 'wrong_variable.action'
+    puts 'Case 3'
+else
+  variable.action
 end
 ```
 
