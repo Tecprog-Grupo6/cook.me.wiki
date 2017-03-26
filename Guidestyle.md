@@ -11,7 +11,7 @@
 # **1. Header**
 The header must content the class name, file name and description of the class. The lines of # contains 70 #.
 
-```
+```ruby
 ######################################################################
 # File name: comments_controller.rb
 # Class name: CommentsController
@@ -22,7 +22,7 @@ The header must content the class name, file name and description of the class. 
 # **2. Indentation and Spacing**
 The indentation levels are defined with two spaces instead of a TAB.  Each line must contain a maximum of 80 characters, and a single blank line must be used to separate methods from a class, or logical blocks within methods.
 
-```
+```ruby
 #wrong
 def enterprise_group_ranking
 
@@ -50,7 +50,8 @@ end
 ```
 
 * There are only one statement per line.
-```
+
+```ruby
 #wrong
 puts 'testcase'; # superfluous semicolon
 
@@ -63,7 +64,8 @@ puts 'test'
 puts 'case'
 ```
 * Classes with no body definitions are not defined in a single-line format.
-```
+
+```ruby
 #wrong
 PaymentClass = Class.new(Payment)
 
@@ -73,7 +75,8 @@ class Payment < ActiveRecord::Base
 end
 ```
 * Methods also must not be defined in a single-line format.
-```
+
+```ruby
 #wrong
 def refresh!; something; something_else; end
 
@@ -92,7 +95,9 @@ end
      * Spaces are also used before operators.
      * The exception regarding operators is the exponent operator.
      * No spaces are used after !.
-```#wrong
+
+```ruby
+#wrong
 array = [element1,element2,element3]
 
 puts "(I'm a string)"
@@ -120,7 +125,8 @@ false_boolean = !true
 ```
 * No spaces are used inside range operators.
 * The `when` statement is indented one level deeper than `case` statement.
-```
+
+```ruby
 #wrong
 case
 when variable.action == ''
@@ -147,7 +153,7 @@ end
 ```
 * Parameters of method calls, when spamming more than one line, are indented.
 
-```
+```ruby
 #wrong
 def a_simple_method ( argument_one, argument_two, argument_three, argument_four,argument_five, argument_six, argument_seven)
   #content starts here
@@ -168,7 +174,7 @@ end
 
 * Every variable must be initialized.
 
-```
+```ruby
 #wrong
 user_name
 user_age
@@ -178,7 +184,7 @@ user_name = ""
 user_age = 0
 :: is used only for constants and constructors. Not for regular method invocation.
 ```
-```
+```ruby
 #wrong
 PaymentClass::payment_class_method
 
@@ -189,7 +195,7 @@ EnterpriseModule::EnterpriseSomeClass::SOME_CONST
 
 * Optional parameters are defined at the end of the parameters list. Each must be used instead of for, unless it is unavoidable.
 
-```
+```ruby
 #wrong
 def last_sanction
   sanctions = [ "section1","section2","section3" ]
@@ -211,7 +217,7 @@ end
 
 * Use if/else statement to express conditions. The condition of a if/else statement is written on the same line and between parenthesis, and the body of an if/else statement is closed by {}. Opening braces are written on the same line.
 
-```
+```ruby
 #wrong
 if 5 > 4
   puts "It's true"
@@ -225,7 +231,7 @@ end
 
 * Every if statement must have an additional else statement.
 
-```
+```ruby
 #wrong
 user_name = "Bob"
 
@@ -249,7 +255,7 @@ end
 * The operator ! must be used instead of not.
 * The operators && and || must not be used. Instead, are used the keywords and and or.
 
-```
+```ruby
 #wrong
 if ( 5 > 4 && 6 > 5 ){
   puts "It's true"
@@ -278,7 +284,7 @@ end
 
 * Parenthesis around parameters of methods that are part of an internal DSL, such as Rake, Rails or RSpec, methods that have a keyword status in Ruby, like attr_reader or puts, and attribute access methods, must be omitted. In any other methods, parenthesis must be used around parameters.
 
-```
+```ruby
 #wrong
 class Payment
   attr_reader( :name, :date )
@@ -305,7 +311,8 @@ end
   * variables
   * naming files
   * naming directories
-```
+
+```ruby
 #wrong
 def LastPayment
   puts paymentVariable
@@ -316,20 +323,20 @@ def last_payment
   puts payment_variable
 end
 ```
-```
+```ruby
 #wrong
 sanctioType.rb
 #right
 sanction_type.rb
 ```
-```
+```ruby
 #wrong
 App/allModels/sanction_type.rb
 
 #right
 app/all_models/sanction_type.rb
 ```
-```
+```ruby
 #wrong
 class User_controller < ActiveRecord::Base
   #class content
@@ -342,7 +349,7 @@ end
 ```
 
 * `SCREAMING_SNAKE_CASE` is used for constants and global variables.
-```
+```ruby
 #wrong
 constant_sanction = "I'm a constant"
 
@@ -354,7 +361,7 @@ CONSTANT_SANCTION = "I'm a constant"
 
 * Use block comments instead of single line comments.
 
-```
+```ruby
 #wrong
 =begin
 comment line
@@ -370,7 +377,7 @@ another comment line
 * Comments are written in english.
 * Comments longer than one word are Capitalized, and end with a period. A space is used after a period.
 
-```
+```ruby
 #wrong
 
 # i'm a long comment, you should've notice that my lenght is being
@@ -384,7 +391,7 @@ another comment line
 
 * Comments of each method must have description,parameters and its return.
 
-```
+```ruby
 # Description: Searchs for a enterprise according the params sent by user,
 # once did it, return a set of enterprises with pagination.
 # Parameters: none.
@@ -395,7 +402,7 @@ another comment line
 
 * Classes must have a consistent structure. The class definition is followed by, in this order: extendand include, inner classes, constants, attribute macros, other macros (if any), public class methods, initializations, public instance methods, and, near the end, protected and private methods.
 
-```
+```ruby
 class Payment
   # extend and include go first
   extend SomeModule
@@ -446,7 +453,7 @@ end
 
 * Multi-line classes must not be nested. Instead, each class must have its own file.
 
-```
+```ruby
 #wrong
 # foo.rb
 class User
@@ -483,7 +490,7 @@ end
 
 * Modules should be preferred instead of classes, if they only have class methods. A class should only be created if it makes sense to do so.
 
-```
+```ruby
 #wrong
 class UserClass
   def self.some_method
@@ -511,7 +518,7 @@ end
 
 * The attr functions must be used to define trivial accessors or mutators.
 
-```
+```ruby
 #wrong
 class OneClass
   def initialize(value, date)
@@ -543,7 +550,7 @@ end
 
 * `attr_reader` and `attr_accessor` must be used instead of `attr`.
 
-```
+```ruby
 # wrong
 attr :value, true
 attr :one, :two, :three
@@ -559,7 +566,7 @@ attr_reader :one, :two, :three
 
 * The visibility method must be indented on the same level as the method they apply to. One blank line must be used above and below the visibility level.
 
-```
+```ruby
 class Payment
   def public_method
     # content starts here
@@ -576,7 +583,7 @@ end
 
 `self.method` must be used to define class methods.
 
-```
+```ruby
 class User
   self.user_self_method
     # content starts here
@@ -593,7 +600,7 @@ end
 
 * **fail/raise** must not be used with an exception instance, instead being used with an exception and a message as arguments.
 
-```
+```ruby
 #wrong
 fail PaymentException.new('message')
 # Note that there is no way to do `fail SomeException.new('message'), backtrace`.
@@ -607,7 +614,7 @@ fail PaymentException, 'message'
 
 * Array and hash creation notation must be used in its literal form.
 
-```
+```ruby
 #wrong
 array = %w(here have an array)
 
@@ -617,7 +624,7 @@ array = [ 'here',  'have',  'an', 'array' ]
 
 * Comma after the last item of an array or hash must not be used.
 
-```
+```ruby
 #wrong
 array = [ 'here',  'have',  'an', 'array
 ', ]
@@ -628,7 +635,7 @@ array = [ 'here',  'have',  'an', 'array' ]
 
 * first and last must be used accessing the first or last item of an array or hash, instead of [0] or [-1].
 
-```
+```ruby
 #wrong
 First_element = array[0]
 
@@ -638,7 +645,7 @@ First_element = array.first
 
 * Symbols must be used instead of strings as hash keys, unless for some reason unavoidable.
 
-```
+```ruby
 #wrong
 hash = { 'key1' => 1, 'key2' => 2, 'key3' => 3 }
 
@@ -648,7 +655,7 @@ hash = { key1: 1, key2: 2, key3: 3 }
 
 * Hash keys must follow the Ruby 1.9 hash literal syntax , being composed of the symbol name, followed by a colon and the key value.
 
-```
+```ruby
 #wrong
 hash = { :key1 => 1, :key2 => 2, :key3 => 3 }
 
@@ -658,7 +665,7 @@ hash = { key1: 1, key2: 2, key3: 3 }
 
 * If there is a key that is not a symbol in a hash, the hash rocket syntax must be used for all keys instead of the Ruby 1.9 hash literal syntax.
 
-```
+```ruby
 #wrong
 { key_a: 1, 'key_b': 2 }
 
