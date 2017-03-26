@@ -16,9 +16,7 @@ Cook.me is a social media and social networking website focused on connecting pe
 |The problem|              |
 |------------------------|---------|
 |Affects    |              |
-|------------------------|---------|
 |The impact is|            |
-|------------------------|---------|
 |A good solution would be|  |
 
 ## Product Resources
