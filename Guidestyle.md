@@ -604,3 +604,66 @@ fail PaymentException.new('message')
 fail PaymentException, 'message'
 # Consistent with `fail SomeException, 'message', ba´cktrace`.
 ```
+
+# **8. Collections**
+
+* Array and hash creation notation must be used in its literal form.
+
+```
+# wrong
+array = %w(here have an array)
+
+# right
+array = [ 'here',  'have',  'an', 'array' ]
+```
+
+* Comma after the last item of an array or hash must not be used.
+
+```
+# wrong
+array = [ 'here',  'have',  'an', 'array
+', ]
+
+# right
+array = [ 'here',  'have',  'an', 'array' ]
+```
+
+* first and last must be used accessing the first or last item of an array or hash, instead of [0] or [-1].
+
+```
+#wrong
+First_element = array[0]
+
+#right
+First_element = array.first
+```
+
+* Symbols must be used instead of strings as hash keys, unless for some reason unavoidable.
+
+```
+# wrong
+hash = { 'key1' => 1, 'key2' => 2, 'key3' => 3 }
+
+# right
+hash = { key1: 1, key2: 2, key3: 3 }
+```
+
+* Hash keys must follow the Ruby 1.9 hash literal syntax , being composed of the symbol name, followed by a colon and the key value.
+
+```
+#wrong
+hash = { :key1 => 1, :key2 => 2, :key3 => 3 }
+
+# right
+hash = { key1: 1, key2: 2, key3: 3 }
+```
+
+* If there is a key that is not a symbol in a hash, the hash rocket syntax must be used for all keys instead of the Ruby 1.9 hash literal syntax.
+
+```
+#wrong
+{ key_a: 1, 'key_b': 2 }
+
+#right
+{ :key_a => 1, 'key_b' => 2 }
+```
