@@ -119,7 +119,7 @@ exponent_variable = 2**5
 false_boolean = !true
 ```
 * No spaces are used inside range operators.
-* The **when** statement is indented one level deeper than **case** statement.
+* The `when` statement is indented one level deeper than `case` statement.
 ```
 #wrong
 case
