@@ -3,8 +3,7 @@
 * **1. [[Home]]**
 * **2. [[Project description]]**
 * **3. [[Technologies used]]**
-* **4. [[Tools used]]**
-* **5. [[Methodology]]**
-* **6. [[Guidestyle]]**
-* **7. [[Environment configuration]]**
-* **8. [[Branches policy]]**
+* **4. [[Methodology]]**
+* **5. [[Guidestyle]]**
+* **6. [[Environment configuration]]**
+* **7. [[Branches policy]]**
