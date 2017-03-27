@@ -19,7 +19,7 @@ All those who have affinity with gastronomy from the simplest to the most sophis
 The free sharing of gastronomic experiences.
 
 * **A good solution would be:**
-The scarcity of social networks focused only on gastronomy, where it is possible to organize and share with your friends your recipes and meet new people who enjoy cooking.
+A social networks focused only on gastronomy, where it is possible to organize and share with your friends your recipes and meet new people who enjoy cooking.
 
 ## **4. Product Position Judgment**
 * **Destined to:**
