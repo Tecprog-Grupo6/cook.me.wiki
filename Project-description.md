@@ -1,6 +1,7 @@
 # Project description
 
 ## 1. Introduction
+Have you ever looked for recipes on the internet? Have you noticed how many different ways of preparation the same recipe can have? Instead of wasting hours searching, let Cook.me facilitate your search for the ideal recipe with the best tutorial.
 Cook.me is a social media and social networking website focused on connecting people in the cooking world. Through the service, users will be able to follow and interact with cooks and aspiring cooks from all over the world, and in addition, they will be able to post their own recipes and become famous cooks participating in the recipes ranking.
 
 ## 2. Scope
