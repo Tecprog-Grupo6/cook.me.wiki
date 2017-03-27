@@ -302,12 +302,11 @@ correct_logic = is_fuit && (is_red || is_orange)
 
 # **4. Naming**
 
+* Names are defined in english.
+
 * Class names are `CamelCase`.
 
-* Methods and variables are `snake_case`.
-
-* Names are defined in english.
-  * snake_case is used for:
+* snake_case is used for:
   * symbols
   * methods
   * variables
