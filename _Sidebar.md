@@ -4,6 +4,6 @@
 * **2. [[Project description]]**
 * **3. [[Technologies used]]**
 * **4. [[Methodology]]**
-* **5. [[Guidestyle]]**
+* **5. [[Styleguide]]**
 * **6. [[Environment configuration]]**
 * **7. [[Branches policy]]**
