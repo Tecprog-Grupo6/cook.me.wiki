@@ -31,7 +31,11 @@ Want to organize their cookbooks and share with friends and like people.
 * **The Cook.me:**
 Is a social media and social networking website focused on connecting people in the cooking world.
 
-## 4. Product Backlog
+## 4. User Summary
+
+* **Cooks**: Common cook.me user.
+
+## 5. Product Backlog
 
 * [Create a cooks profile]()
 * [Visualize cooks data]()
