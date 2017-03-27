@@ -9,14 +9,12 @@
 9. [References]()
 
 # **1. Header**
-The header must content the class name, file name and description of the class. The lines of # contains 70 #.
+The header must content the class name, file name and description of the class.
 
 ```ruby
-######################################################################
 # File name: comments_controller.rb
 # Class name: CommentsController
 # Description: Controller used to communicate with the view highways/show
-######################################################################
 ```
 
 # **2. Indentation and Spacing**
