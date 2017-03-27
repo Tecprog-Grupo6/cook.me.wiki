@@ -376,7 +376,7 @@ another comment line
 =end
 
 #right
-# good
+# Good.
 # Comment line.
 # Another comment line.
 ```
