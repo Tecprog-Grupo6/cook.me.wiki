@@ -27,13 +27,15 @@ The indentation levels are defined with two spaces instead of a TAB.  Each line 
 def enterprise_group_ranking
 
   @quantity = params[:sanctions_count]
-  @enterprises = Enterprise.where(sanctions_count: @quantity).paginate(:page => params[:page], :per_page => 10)
+  @enterprises = Enterprise.where(sanctions_count: @quantity)
+                 .paginate(:page => params[:page], :per_page => 10)
 
 end
 def payment_group_ranking
 
   @quantity = params[:payments_count]
-  @enterprises = Enterprise.where(payments_count: @quantity).paginate(:page => params[:page], :per_page => 10)
+  @enterprises = Enterprise.where(payments_count: @quantity)
+                 .paginate(:page => params[:page], :per_page => 10)
 
 end
 
