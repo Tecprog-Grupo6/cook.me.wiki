@@ -104,9 +104,9 @@ puts "(I'm a string)"
 puts "[I'm a string]"
 puts "{I'm a string}"
 
-range1 = ( 1 .. 10 )
+range1 = (1 .. 10)
 
-exponent_variable = 2 ** 5
+exponent_variable = 2**5
 
 false_boolean = ! true
 
@@ -117,9 +117,9 @@ puts "( I'm a word )"
 puts "[ I'm a string ]"
 puts "{ I'm a string }"
 
-range1 = (1..10)
+range1 = ( 1..10 )
 
-exponent_variable = 2**5
+exponent_variable = 2 ** 5
 
 false_boolean = !true
 ```
