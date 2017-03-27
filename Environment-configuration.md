@@ -5,7 +5,7 @@
 | Date | Version | Description | Author |
 |------|---------|-------------|--------|
 | March 17, 2017 | 0.0 | Initial version | Mateus de Morais |
-| March 20, 2017 | 0.1 | Translating into English | Mateus de Morais |
+| March 20, 2017 | 0.1 | English Translated | Mateus de Morais |
 
 # On Ubuntu 16.04.2 LTS
 
