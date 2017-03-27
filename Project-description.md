@@ -14,7 +14,9 @@ Cook.me is a social media and social networking website focused on connecting pe
 ## 3. Positioning
 ### 3.1 Problem Description
 
-* **The problem:**...
+* **The problem:**
+It is often difficult to organize your favorite recipes or find yourself in the middle of so many recipes. An even bigger problem comes up when you want to share your recipes with your friends or show some results from a recipe.
+
 * **Affects:**
 All those who have affinity with gastronomy from the simplest to the most sophisticated.
 
