@@ -31,9 +31,7 @@ Want to organize their cookbooks and share with friends and like people.
 * **The Cook.me:**
 Is a social media and social networking website focused on connecting people in the cooking world.
 
-## Product Resources
-
-## Product Requirements
+## 4. Product Backlog
 
 * [System must allow the creation of a user]()
 * [System must allow the user to visualize their data]()
