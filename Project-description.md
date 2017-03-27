@@ -26,6 +26,16 @@ The free sharing of gastronomic experiences.
 * **A good solution would be:**
 The scarcity of social networks focused only on gastronomy, where it is possible to organize and share with your friends your recipes and meet new people who enjoy cooking.
 
+## **4. Product Position Judgment**
+* **Destined to:**
+People who like cooking
+
+* **That:**
+Want to organize their cookbooks and share with friends and like people.
+
+* **The Cook.me:**
+Is a social media and social networking website focused on connecting people in the cooking world.
+
 ## Product Resources
 
 ## Main Requirements
