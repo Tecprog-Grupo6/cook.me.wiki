@@ -1,9 +1,10 @@
 # Project description
 
 ## 1. Introduction
+Cook.me is a social media and social networking website focused on connecting people in the cooking world. Through the service, users will be able to follow and interact with cooks and aspiring cooks from all over the world, and in addition, they will be able to post their own recipes and become famous cooks participating in the recipes ranking.
 
 ## 2. Scope
-Cook.me is a social media and social networking website focused on connecting people in the cooking world. Through the service, users will be able to follow and interact with cooks and aspiring cooks from all over the world, and in addition, they will be able to post their own recipes and become famous cooks participating in the recipes ranking.
+The main goal of this project is to develop a social media like website to bring ease of access to recipes and cooking tutorials for the users, providing good user experience and well developed and intuitive functionalities.  
 
 ## 3. Positioning
 ### 3.1 Problem Description
