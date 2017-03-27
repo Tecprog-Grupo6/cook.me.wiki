@@ -7,4 +7,4 @@
 
 ## 2. Continuous Integration
 
-* The tool used to aid the continuous integration process of the [cook.me](https://github.com/Tecprog-Grupo6/cook.me/wiki) project is Travis-CI
+* The tool used to aid the continuous integration process of the [cook.me](https://github.com/Tecprog-Grupo6/cook.me/wiki) project is [Travis-CI](https://travis-ci.org/Tecprog-Grupo6/cook.me)
