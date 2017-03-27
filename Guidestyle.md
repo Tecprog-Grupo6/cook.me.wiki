@@ -235,18 +235,15 @@ end
 #wrong
 user_name = "Bob"
 
-if(user_name != nil){
+if(user_name != nil)
   puts user_name
-  }
 end
 
 #right
-if( user_name != nil ){
+if( user_name != nil )
   puts user_name
-  }
-else{
+else
   # nothing to do!
-  }
 end
 ```
 
@@ -257,26 +254,22 @@ end
 
 ```ruby
 #wrong
-if ( 5 > 4 && 6 > 5 ){
+if ( 5 > 4 && 6 > 5 )
   puts "It's true"
-  }
 end
 
-if ( 5 > 4 || 6 > 5 ){
+if ( 5 > 4 || 6 > 5 )
   puts "It's true"
-  }
 end
 
 #right
 
-if ( 5 > 4 and 6 > 5 ){
+if ( 5 > 4 and 6 > 5 )
   puts "It's true"
-  }
 end
 
-if ( 5 > 4 or 6 > 5 ){
+if ( 5 > 4 or 6 > 5 )
   puts "It's true"
-  }
 end
 ```
 
