@@ -33,4 +33,15 @@ Is a social media and social networking website focused on connecting people in 
 
 ## Product Resources
 
-## Main Requirements
+## Product Requirements
+
+* [System must allow the creation of a user]()
+* [System must allow the user to visualize their data]()
+* [System must allow the user to change their data]()
+* [System must allow the user to delete your account]()
+* [System must allow the user to sign in]()
+* [System must allow the user to sign out]()
+* [System must allow the user to post recipes in their cookbook]()
+* [System must allow the user to visualize recipes from their cookbook]()
+* [System must allow the user to change recipes from their cookbook]()
+* [System must allow the user to delete recipes from their cookbook]()
