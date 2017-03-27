@@ -1,11 +1,5 @@
 # Project description
 
-## Revision History
-
-| Date | Version | Description | Author |
-|------|---------|-------------|--------|
-| March 20, 2017 | 0.0 | Adding template | Mateus de Morais |
-
 ## 1. Introduction
 
 ## 2. Scope
