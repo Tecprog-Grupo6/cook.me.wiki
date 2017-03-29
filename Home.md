@@ -18,4 +18,4 @@ The team consists of:
 | <img src="http://i.imgur.com/QEaZWK9.jpg" alt="Imgur" width="90" height="90"/> | Iolane Caroline Alves de Andrade | andrade.icaa@gmail.com | [IolaneAndrade](https://github.com/IolaneAndrade) |
 | <img src="http://i.imgur.com/js8pCSNs.jpg" alt="Imgur" width="90" height="90"/> | Mateus de Morais Amaro da Silva | mateusmorais@hotmail.com.br | [mateusdemorais](https://github.com/mateusdemorais) |
 | <img src="http://res.cloudinary.com/dzxnquue1/image/upload/nophoto_user_p2j2qq" alt="No photo" width="90" height="90"/> | Matheus Clemente Carvalho de Azevedo | matheus.klementt@gmail.com | [Klementt](https://github.com/Klementt) |
-| <img src="http://res.cloudinary.com/dzxnquue1/image/upload/nophoto_user_p2j2qq" alt="No photo" width="90" height="90"/> | Rudison | | |
+| <img src="http://res.cloudinary.com/dzxnquue1/image/upload/nophoto_user_p2j2qq" alt="No photo" width="90" height="90"/> | Rudmar Rodrigues | rudmar_junior@hotmail.com | |
