@@ -102,9 +102,9 @@ puts "(I'm a string)"
 puts "[I'm a string]"
 puts "{I'm a string}"
 
-range1 = ( 1 .. 10 )
+range1 = (1 .. 10)
 
-exponent_variable = 2 ** 5
+exponent_variable = 2**5
 
 false_boolean = ! true
 
@@ -115,9 +115,9 @@ puts "( I'm a word )"
 puts "[ I'm a string ]"
 puts "{ I'm a string }"
 
-range1 = (1..10)
+range1 = ( 1..10 )
 
-exponent_variable = 2**5
+exponent_variable = 2 ** 5
 
 false_boolean = !true
 ```
@@ -207,7 +207,7 @@ end
 
 #right
 def last_sanction
-  sanctions = [ "section1","section2","section3" ]
+  sanctions = [ "section1", "section2", "section3" ]
 
   sanctions.each do |sanction|
     puts sanction
