@@ -47,20 +47,6 @@ def payment_group_ranking
 end
 ```
 
-* There are only one statement per line.
-
-```ruby
-#wrong
-puts 'testcase'; # superfluous semicolon
-
-puts 'test'; puts 'case' # two expressions on the same line
-
-#right
-puts 'testcase'
-
-puts 'test'
-puts 'case'
-```
 * Classes with no body definitions are not defined in a single-line format.
 
 ```ruby
@@ -72,35 +58,23 @@ class Payment < ActiveRecord::Base
     #content starts here
 end
 ```
-* Methods also must not be defined in a single-line format.
-
-```ruby
-#wrong
-def refresh!; something; something_else; end
-
-#right
-def refresh!
-  s = SanctionType.find_by_description(self.description)
-end
-```
 
 * Spaces are used after:
      * commas
      * colons
      * operators
      * semicolons
-     * around {, [, ( and before }, ] and )
      * Spaces are also used before operators.
      * The exception regarding operators is the exponent operator.
      * No spaces are used after !.
 
 ```ruby
 #wrong
-array = [element1,element2,element3]
+array = [ element1,element2,element3 ]
 
-puts "(I'm a string)"
-puts "[I'm a string]"
-puts "{I'm a string}"
+puts "( I'm a string )"
+puts "[ I'm a string ]"
+puts "{ I'm a string }"
 
 range1 = (1 .. 10)
 
@@ -109,13 +83,13 @@ exponent_variable = 2**5
 false_boolean = ! true
 
 #right
-array = [ element1, element2, element3 ]
+array = [element1, element2, element3]
 
-puts "( I'm a word )"
-puts "[ I'm a string ]"
-puts "{ I'm a string }"
+puts "(I'm a word)"
+puts "[I'm a string]"
+puts "{I'm a string}"
 
-range1 = ( 1..10 )
+range1 = (1..10)
 
 exponent_variable = 2 ** 5
 
@@ -198,7 +172,7 @@ EnterpriseModule::EnterpriseSomeClass::SOME_CONST
 ```ruby
 #wrong
 def last_sanction
-  sanctions = [ "section1","section2","section3" ]
+  sanctions = ["section1","section2","section3"]
 
   for sanction in sanctions
     puts sanction
@@ -207,7 +181,7 @@ end
 
 #right
 def last_sanction
-  sanctions = [ "section1", "section2", "section3" ]
+  sanctions = ["section1", "section2", "section3"]
 
   sanctions.each do |sanction|
     puts sanction
@@ -215,7 +189,7 @@ def last_sanction
 end
 ```
 
-* Use if/else statement to express conditions. The condition of a if/else statement is written on the same line and between parenthesis, and the body of an if/else statement is closed by {}. Opening braces are written on the same line.
+* Use if/else statement to express conditions. The condition of a if/else statement is written on the same line and between parenthesis.
 
 ```ruby
 #wrong
@@ -224,7 +198,7 @@ if 5 > 4
 end
 
 #right
-if ( 5 > 4 )
+if (5 > 4)
   puts "It's true"
 end
 ```
@@ -254,22 +228,30 @@ end
 
 ```ruby
 #wrong
-if ( 5 > 4 && 6 > 5 )
+if (5 > 4 && 6 > 5)
   puts "It's true"
+else
+  # nothing to do!
 end
 
-if ( 5 > 4 || 6 > 5 )
+if (5 > 4 || 6 > 5)
   puts "It's true"
+else
+  # nothing to do!
 end
 
 #right
 
-if ( 5 > 4 and 6 > 5 )
+if (5 > 4 and 6 > 5)
   puts "It's true"
+else
+  # nothing to do!
 end
 
-if ( 5 > 4 or 6 > 5 )
+if (5 > 4 or 6 > 5)
   puts "It's true"
+else
+  # nothing to do!
 end
 ```
 
@@ -280,7 +262,7 @@ end
 ```ruby
 #wrong
 class Payment
-  attr_reader( :name, :date )
+  attr_reader(:name, :date)
   # content starts here
 end
 
@@ -304,7 +286,7 @@ correct_logic = is_fuit && (is_red || is_orange)
 
 * Names are defined in english.
 
-* Class names are `CamelCase`.
+* Class names are `PascalCase`.
 
 * snake_case is used for:
   * symbols
@@ -620,18 +602,18 @@ fail PaymentException, 'message'
 array = %w(here have an array)
 
 #right
-array = [ 'here',  'have',  'an', 'array' ]
+array = ['here',  'have',  'an', 'array']
 ```
 
 * Comma after the last item of an array or hash must not be used.
 
 ```ruby
 #wrong
-array = [ 'here',  'have',  'an', 'array
+array = ['here',  'have',  'an', 'array
 ', ]
 
 #right
-array = [ 'here',  'have',  'an', 'array' ]
+array = ['here',  'have',  'an', 'array']
 ```
 
 * first and last must be used accessing the first or last item of an array or hash, instead of [0] or [-1].
@@ -648,28 +630,28 @@ First_element = array.first
 
 ```ruby
 #wrong
-hash = { 'key1' => 1, 'key2' => 2, 'key3' => 3 }
+hash = {'key1' => 1, 'key2' => 2, 'key3' => 3}
 
 #right
-hash = { key1: 1, key2: 2, key3: 3 }
+hash = {key1: 1, key2: 2, key3: 3}
 ```
 
 * Hash keys must follow the Ruby 1.9 hash literal syntax , being composed of the symbol name, followed by a colon and the key value.
 
 ```ruby
 #wrong
-hash = { :key1 => 1, :key2 => 2, :key3 => 3 }
+hash = {:key1 => 1, :key2 => 2, :key3 => 3}
 
 #right
-hash = { key1: 1, key2: 2, key3: 3 }
+hash = {key1: 1, key2: 2, key3: 3}
 ```
 
 * If there is a key that is not a symbol in a hash, the hash rocket syntax must be used for all keys instead of the Ruby 1.9 hash literal syntax.
 
 ```ruby
 #wrong
-{ key_a: 1, 'key_b': 2 }
+{key_a: 1, 'key_b': 2}
 
 #right
-{ :key_a => 1, 'key_b' => 2 }
+{:key_a => 1, 'key_b' => 2}
 ```
