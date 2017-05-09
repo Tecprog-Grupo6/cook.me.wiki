@@ -7,3 +7,10 @@
 * **5. [[Styleguide]]**
 * **6. [[Environment configuration]]**
 * **7. [[Branches policy]]**
+
+## Sprints
+
+* **[[Sprint 0]]**
+* **[[Sprint 1]]**
+* **[[Sprint 2]]**
+* **[[Sprint 3]]**
