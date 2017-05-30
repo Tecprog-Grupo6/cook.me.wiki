@@ -4,7 +4,7 @@
 
 ### Duration
 
-**1 week:** Monday, May 29, 2017 (29/05/2017) ~ Monday, June 15, 2017 (15/06/2017)
+**1 week:** Monday, May 29, 2017 (29/05/2017) ~ Monday, June 05, 2017 (05/06/2017)
 
 ### Roles
 
