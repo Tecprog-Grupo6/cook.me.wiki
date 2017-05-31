@@ -21,5 +21,5 @@
 * **US_FavoriteRecipe (5):** Create a list of favorite recipes.
 * **US_CommentRecipe (5):** Add comments in a posted recipe.
 * **US_ImageRecipe (5):** Add a picture while posting a recipe.
-* **US_Pagination (5):** Pagination on the followers, following, recipes and searches.
+* **US_Paginate (5):** Pagination on the followers, following, recipes and searches.
 * **US_Interface (5):** Continue building interface.
