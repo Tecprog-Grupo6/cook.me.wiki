@@ -8,13 +8,18 @@
 
 ### Roles
 
-* **Scrum Master:** 
-* **Product Owner:** 
+* **Scrum Master:** Iolane Andrade
+* **Product Owner:** Anna Larissa
 
-## Planned stories (x points)
+##Technical debt at beginning
 
-* **US_ ():** 
-* **US_ ():** 
-* **US_ ():** 
-* **US_ ():** 
-* **US_ ():** 
+* Build interface;
+
+## Planned Stories (30 points)
+
+* **US_RateRecipe (5):** Evaluation of the recipe
+* **US_FavoriteRecipe (5): ** Creat a list of favorite recipes
+* **US_CommentRecipe (5):** Add comments in a posted recipe
+* **US_ImageRecipe (5):** Add a picture while posting a recipe.
+* **US_Pagination (5):** Pagination os the users, recipes and searches
+* **US_Interface (5):** Continue building interface
