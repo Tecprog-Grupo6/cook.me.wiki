@@ -13,8 +13,9 @@
 
 ## Technical debt at beginning
 
-* 
+* **US_CommentRecipe:** Add comments in a posted recipe.
+* **US_Interface:** Views refactoring.
 
-## Planned Stories ( points)
+## Planned Stories
 
-* **US_ ():** 
+* **US_MissingTests:** Create the missing tests.
