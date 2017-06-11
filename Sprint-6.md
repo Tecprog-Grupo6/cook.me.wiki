@@ -8,8 +8,8 @@
 
 ### Roles
 
-* **Scrum Master:** 
-* **Product Owner:** 
+* **Scrum Master:** Breno Mariz
+* **Product Owner:** Mateus de Morais
 
 ## Technical debt at beginning
 
