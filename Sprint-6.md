@@ -15,8 +15,11 @@
 
 * **US_CommentRecipe:** Add comments in a posted recipe.
 * **US_Interface:** Views refactoring.
+* **US_FavoriteRecipe:** Create a list of favorite recipes.
 
 ## Planned Stories
 
 * **US_MissingTests:** Create the missing tests.
 * **US_Chat:** Create a chat system.
+* **US_BugFixes:** Fix existing bugs.
+* **US_UserPagesAuthentication:** Properly handle authentication.
