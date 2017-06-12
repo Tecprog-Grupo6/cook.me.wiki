@@ -19,3 +19,4 @@
 ## Planned Stories
 
 * **US_MissingTests:** Create the missing tests.
+* **US_Chat:** Create a chat system.
